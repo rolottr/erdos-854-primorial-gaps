@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its proofs or certificates."
+type: software
+title: "Primorial gaps and perturbation obstructions for Erdős #854(ii)"
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-854-primorial-gaps"

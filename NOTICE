@@ -1,0 +1,13 @@
+Primorial gaps and perturbation obstructions for Erdős #854(ii)
+Copyright 2026 Nicolas Fernando Martini <nmartini.dev@gmail.com>
+
+Parts of Obstruction.lean and Audit.lean are adapted from
+FormalConjectures/ErdosProblems/235.lean and 854.lean in
+https://github.com/google-deepmind/formal-conjectures
+at 384a0d0e79b08027ae992a3feda8fa75c794806a.
+Copyright 2026 The Formal Conjectures Authors.
+Licensed under the Apache License, Version 2.0.
+
+The five definition texts are unchanged. The imports and surrounding
+declarations differ. The proposition for part (ii) is recorded separately
+as PartII, without the upstream theorem or its attributes.
